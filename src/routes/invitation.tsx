@@ -141,16 +141,16 @@ function Invitation() {
 
           <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:items-baseline sm:justify-center sm:gap-8">
             <div className="text-center">
-              <h1 className="font-script text-6xl leading-[1.05] text-[--cream] drop-shadow-[0_2px_10px_oklch(0_0_0/0.3)] sm:text-7xl">Adithya N K</h1>
+              <h1 className="font-script text-6xl leading-[1.05] text-[--cream] drop-shadow-[0_2px_10px_oklch(0_0_0/0.3)] sm:text-7xl">Akshay M</h1>
               <p className="mt-2 font-serif-body text-[13px] italic tracking-wide text-[--gold-soft]">
-                D/O V P Damodaran &amp; Rema N K
+                S/O Sunil Kumar M &amp; Sheeja T K
               </p>
             </div>
             <p className="font-script text-5xl gold-text sm:text-6xl">&amp;</p>
             <div className="text-center">
-              <h1 className="font-script text-6xl leading-[1.05] text-[--cream] drop-shadow-[0_2px_10px_oklch(0_0_0/0.3)] sm:text-7xl">Akshay M</h1>
+              <h1 className="font-script text-6xl leading-[1.05] text-[--cream] drop-shadow-[0_2px_10px_oklch(0_0_0/0.3)] sm:text-7xl">Adithya N K</h1>
               <p className="mt-2 font-serif-body text-[13px] italic tracking-wide text-[--gold-soft]">
-                S/O Sunil Kumar M &amp; Sheeja T K
+                D/O V P Damodaran &amp; Rema N K
               </p>
             </div>
           </div>
@@ -221,10 +221,10 @@ function Invitation() {
             <VenueCard
               badge="RECEPTION"
               title="Century  Convention Center"
-              place="Manjery, Malappuram"
+              place="Manjeri, Malappuram"
               when="23 AUG 2026 · SUNDAY · 11:00 AM – 2:00 PM"
               blurb="An afternoon filled with love, laughter, delicious food, and unforgettable memories."
-              mapQuery="Century Convention Center Manjery Malappuram"
+              mapQuery="Century Convention Center Manjeri Malappuram"
             />
           </div>
         </section>
@@ -241,10 +241,8 @@ function Invitation() {
             Together with our families, we request the honour of your presence
             as we begin this beautiful journey of love.
           </p>
-          <p className="mt-6 font-script text-5xl gold-text">Adithya &amp; Akshay</p>
-          <p className="mt-4 font-display text-[10px] tracking-[0.55em] text-[--gold-soft]">
-            WITH LOVE FROM KANNUR · 2026
-          </p>
+          <p className="mt-6 font-script text-5xl gold-text">Akshay &amp; Adithya</p>
+          
         </section>
       </div>
     </main>

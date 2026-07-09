@@ -11,25 +11,25 @@ const HOME_IMAGE_URL = new URL(wedding2.url, SITE_URL).href;
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { title: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         name: "description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
-      { property: "og:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { property: "og:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         property: "og:description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
       { property: "og:url", content: HOME_URL },
-      { property: "og:site_name", content: "adithya-akshay-s-wedding.vercel.app" },
+      { property: "og:site_name", content: "akshay-adithya-s-wedding.vercel.app" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: HOME_IMAGE_URL },
-      { property: "og:image:alt", content: "Adithya and Akshay wedding invitation" },
+      { property: "og:image:alt", content: "Akshay and Adithya wedding invitation" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { name: "twitter:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         name: "twitter:description",
         content:
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/")({
       },
       { name: "twitter:url", content: HOME_URL },
       { name: "twitter:image", content: HOME_IMAGE_URL },
-      { name: "twitter:site", content: "@adithya_akshay" },
+      { name: "twitter:site", content: "@akshay_adithya" },
     ],
   }),
   component: Index,
@@ -142,7 +142,7 @@ function Index() {
           </div>
 
           <h1 className="mt-6 font-script text-6xl leading-[1.05] text-[--cream] drop-shadow-[0_2px_10px_oklch(0_0_0/0.35)] sm:text-7xl">
-            Adithya <span className="gold-text">&amp;</span> Akshay
+            Akshay <span className="gold-text">&amp;</span> Adithya
           </h1>
 
           <p className="mx-auto mt-6 max-w-sm font-serif-body text-[17px] italic leading-[1.7] text-[--cream]/85">

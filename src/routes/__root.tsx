@@ -78,29 +78,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { title: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         name: "description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
-      { name: "author", content: "Adithya & Akshay" },
+      { name: "author", content: "Akshay & Adithya" },
       { property: "og:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
       {
         property: "og:description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
-      { property: "og:site_name", content: "adithya-akshay-s-wedding.vercel.app" },
+      { property: "og:site_name", content: "akshay-adithya-s-wedding.vercel.app" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { name: "twitter:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         name: "twitter:description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
-      { name: "twitter:site", content: "@adithya_akshay" },
+      { name: "twitter:site", content: "@akshay_adithya" },
     ],
     links: [
       {
