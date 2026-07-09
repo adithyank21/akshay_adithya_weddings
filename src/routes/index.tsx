@@ -4,7 +4,7 @@ import mandala from "@/assets/mandala.png";
 import lotus from "@/assets/lotus.png";
 import wedding2 from "@/assets/wedding-2.jpeg.asset.json";
 
-const SITE_URL = "https://adithya-akshay-s-wedding.vercel.app";
+const SITE_URL = "https://akshay-adithya-weddings.vercel.app";
 const HOME_URL = `${SITE_URL}/`;
 const HOME_IMAGE_URL = new URL(wedding2.url, SITE_URL).href;
 

@@ -13,6 +13,9 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { MusicToggle } from "../components/MusicToggle";
 
+const SITE_URL = "https://akshay-adithya-weddings.vercel.app";
+const HOME_URL = `${SITE_URL}/`;
+
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -85,13 +88,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
       { name: "author", content: "Akshay & Adithya" },
-      { property: "og:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { property: "og:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         property: "og:description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
-      { property: "og:site_name", content: "akshay-adithya-s-wedding.vercel.app" },
+      { property: "og:url", content: HOME_URL },
+      { property: "og:site_name", content: "akshay-adithya-weddings.vercel.app" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
@@ -100,6 +104,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
+      { name: "twitter:url", content: HOME_URL },
       { name: "twitter:site", content: "@akshay_adithya" },
     ],
     links: [

@@ -7,32 +7,32 @@ import wedding4 from "@/assets/wedding-4.jpeg";
 import mandala from "@/assets/mandala.png";
 import lotus from "@/assets/lotus.png";
 
-const SITE_URL = "https://adithya-akshay-s-wedding.vercel.app";
+const SITE_URL = "https://akshay-adithya-weddings.vercel.app";
 const INVITATION_URL = `${SITE_URL}/invitation`;
 const INVITATION_IMAGE_URL = new URL(wedding2.url, SITE_URL).href;
 
 export const Route = createFileRoute("/invitation")({
   head: () => ({
     meta: [
-      { title: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { title: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         name: "description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
-      { property: "og:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { property: "og:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         property: "og:description",
         content:
           "Two hearts...❤️ One journey...☺️ A lifetime of love begins here 🤗",
       },
       { property: "og:url", content: INVITATION_URL },
-      { property: "og:site_name", content: "adithya-akshay-s-wedding.vercel.app" },
+      { property: "og:site_name", content: "akshay-adithya-weddings.vercel.app" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: INVITATION_IMAGE_URL },
-      { property: "og:image:alt", content: "Adithya and Akshay wedding invitation" },
+      { property: "og:image:alt", content: "Akshay and Adithya wedding invitation" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Adithya ❤️ Akshay | Wedding Invitation" },
+      { name: "twitter:title", content: "Akshay ❤️ Adithya | Wedding Invitation" },
       {
         name: "twitter:description",
         content:
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/invitation")({
       },
       { name: "twitter:url", content: INVITATION_URL },
       { name: "twitter:image", content: INVITATION_IMAGE_URL },
-      { name: "twitter:site", content: "@adithya_akshay" },
+      { name: "twitter:site", content: "@akshay_adithya" },
     ],
   }),
   component: Invitation,
